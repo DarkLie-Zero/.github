@@ -2,11 +2,11 @@
 
 # DarkLie-Zero
 
-**Software studio · distributed systems · automation · AI**
+**Студия разработки · распределённые системы · автоматизация · ИИ**
 
 Развиваем программную экосистему MysticEgo: инфраструктура, рабочие станции, персональные помощники и цифровые миры.
 
-[Flagship project](https://github.com/ZeroFantom/MysticEgo) · [Orchestra](https://orchestra.isdarkline.ru/) · [Founder / ZeroFantom](https://github.com/ZeroFantom)
+[Основной проект](https://github.com/ZeroFantom/MysticEgo) · [Orchestra](https://orchestra.isdarkline.ru/) · [Основатель · ZeroFantom](https://github.com/ZeroFantom)
 
 </div>
 
@@ -21,10 +21,10 @@
 
 Состояние реализации и релизов — в [репозитории MysticEgo](https://github.com/ZeroFantom/MysticEgo). Направления развития не являются обещанием готовой функциональности.
 
-## Engineering
+## Разработка
 
 C# / .NET · ASP.NET Core · TypeScript / React · Electron · Windows / Linux.
 
 Единый источник исходников, документированные контракты, тестирование и разрешения. Сохраняем историю и авторство, не публикуем приватные архивы, данные и секреты. Разработка отдельных компонентов ведётся через проверяемые изменения.
 
-**EN** · DarkLie-Zero is the studio behind MysticEgo, an evolving software ecosystem for infrastructure, automation and AI-assisted applications.
+[Скачать приложения](https://orchestra.isdarkline.ru/desktop-downloads) · [Лицензия MysticEgo](https://orchestra.isdarkline.ru/license)
