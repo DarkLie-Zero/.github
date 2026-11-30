@@ -1,30 +1,33 @@
 <div align="center">
 
-# DarkLie-Zero
+<img src="https://raw.githubusercontent.com/ZeroFantom/MysticEgo/main/frontend/packages/ui/src/pages/media/ether-causeway.webp" alt="Путник на дороге между мирами Ether and Chaos" width="100%">
 
-**Студия разработки · распределённые системы · автоматизация · ИИ**
+# DarkLie:Zero
 
-Развиваем программную экосистему MysticEgo: инфраструктура, рабочие станции, персональные помощники и цифровые миры.
+**Независимая студия разработки MysticEgo**
 
-[Основной проект](https://github.com/ZeroFantom/MysticEgo) · [Orchestra](https://orchestra.isdarkline.ru/) · [Основатель · ZeroFantom](https://github.com/ZeroFantom)
+[Студия](https://orchestra.isdarkline.ru/studio) · [Разработчик](https://orchestra.isdarkline.ru/developer) · [Исходный код](https://github.com/ZeroFantom/MysticEgo) · [Сборки](https://github.com/ZeroFantom/MysticEgo/releases)
 
 </div>
 
-## MysticEgo
+## Что мы создаём
 
-| Направление | Назначение |
+| Направление | Что можно изучить |
 | --- | --- |
-| Orchestra | Управление инфраструктурой, организациями и площадками |
-| Desktop | Настольные приложения и автоматизация рабочих станций |
-| Assistant | ИИ, персональное пространство, VRM и MCP |
-| Universe | Проектирование игровой вселенной и её механик |
+| **Инфраструктура компьютерных площадок** | Orchestra координирует узлы. Global связывает площадки организации, Local работает с парком станции, а Agent сообщает о состоянии конкретного компьютера. CloudDesk помогает разворачивать и диагностировать стенды. |
+| **Личное пространство** | Audit объединяет профиль, коллектив, ассистента и VRM-аватар. Android Preview даёт доступ к личным сценариям с телефона. |
+| **Ether and Chaos** | Игровой прототип связывает расписания жителей, задания и события в области. Сервер сохраняет последствия в мире. Иллюстрация вверху показывает художественное направление игры. |
 
-Состояние реализации и релизов — в [репозитории MysticEgo](https://github.com/ZeroFantom/MysticEgo). Направления развития не являются обещанием готовой функциональности.
+[Описание компонентов и запуск](https://github.com/ZeroFantom/MysticEgo#возможности) · [Игровые механики](https://github.com/ZeroFantom/MysticEgo/blob/main/docs/spiritual-connection.md)
 
-## Разработка
+## Где следить за работой
 
-C# / .NET · ASP.NET Core · TypeScript / React · Electron · Windows / Linux.
+Текущие задачи и сценарии приёмки ведём в основном репозитории. У студии также есть рабочие репозитории истории, мира и ассетов с доступом для участников.
 
-Единый источник исходников, документированные контракты, тестирование и разрешения. Сохраняем историю и авторство, не публикуем приватные архивы, данные и секреты. Разработка отдельных компонентов ведётся через проверяемые изменения.
+[Задачи MysticEgo](https://github.com/ZeroFantom/MysticEgo/issues) · [Проверки сборок](https://github.com/ZeroFantom/MysticEgo/actions) · [Как внести вклад](https://github.com/ZeroFantom/MysticEgo/blob/main/CONTRIBUTING.md)
 
-[Скачать приложения](https://orchestra.isdarkline.ru/desktop-downloads) · [Лицензия MysticEgo](https://orchestra.isdarkline.ru/license)
+## Пилоты и партнёрство
+
+На пилоте измеряем время подключения станции, обновления и восстановления связи. Для игрового направления ближайший результат — совместное задание с сохранением последствий между сеансами.
+
+[Цели финансирования и порядок расчётов](https://github.com/ZeroFantom/MysticEgo/blob/main/docs/project-funding.md) · [Коммерческое использование](https://github.com/ZeroFantom/MysticEgo/blob/main/docs/legal/commercial.md)
