@@ -24,10 +24,12 @@
 
 Текущие задачи и сценарии приёмки ведём в основном репозитории. У студии также есть рабочие репозитории истории, мира и ассетов с доступом для участников.
 
-[Задачи MysticEgo](https://github.com/ZeroFantom/MysticEgo/issues) · [Проверки сборок](https://github.com/ZeroFantom/MysticEgo/actions) · [Как внести вклад](https://github.com/ZeroFantom/MysticEgo/blob/main/CONTRIBUTING.md)
+[Дорожная карта и задачи по направлениям](https://github.com/ZeroFantom/MysticEgo/blob/main/docs/development-roadmap.md) · [Все задачи MysticEgo](https://github.com/ZeroFantom/MysticEgo/issues) · [Проверки сборок](https://github.com/ZeroFantom/MysticEgo/actions) · [Как внести вклад](https://github.com/ZeroFantom/MysticEgo/blob/main/CONTRIBUTING.md)
 
 ## Пилоты и партнёрство
 
 На пилоте измеряем время подключения станции, обновления и восстановления связи. Для игрового направления ближайший результат — совместное задание с сохранением последствий между сеансами.
 
 [Цели финансирования и порядок расчётов](https://github.com/ZeroFantom/MysticEgo/blob/main/docs/project-funding.md) · [Коммерческое использование](https://github.com/ZeroFantom/MysticEgo/blob/main/docs/legal/commercial.md)
+
+[Условия использования материалов](../LICENSE.md)
